@@ -132,7 +132,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/jfy.png",
     tagline: "Sheet-metal forming and cutting machines",
     description:
-      "JFY supplies press brakes, turret punch presses, shears, and fiber-laser cutters for shops that form and blank sheet every shift. The machines sit in the TRUMPF Group and are specified where repeatable bends and clean edges matter on carbon steel, stainless, and aluminum. CISC offers JFY equipment to Philippine fabricators moving from mixed job-shop work into steadier sheet-metal production.",
+      "JFY is a member of the TRUMPF Group. The brand covers bending, punching, shearing, and CNC laser machines.",
   },
   {
     name: "Weldmax",
@@ -140,7 +140,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/weldmax.png",
     tagline: "MIG wire for everyday fabrication",
     description:
-      "Weldmax covers carbon-steel MIG and MAG wire used on routine fabrication, repair, and production welding. Buyers choose the line for steady feed, predictable deposits, and packaging that suits both storerooms and site boxes. CISC stocks Weldmax consumables so shops can match filler metal to the power sources already on the floor.",
+      "Weldmax flux-cored MIG wire.",
   },
   {
     name: "DWT",
@@ -148,7 +148,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/dwt.png",
     tagline: "Portable pipe beveling and cold cutting",
     description:
-      "DWT builds ID-mount and OD-mount pipe bevelers and clamshell cold cutters for weld preparation away from a machine shop. The tools are made for heavy-wall pipe on pipelines, boilers, and shipyard work where a square, consistent land is required before welding. CISC represents DWT pipe tools for Philippine contractors who prep joints on location.",
+      "DWT pipe bevelers and cold cutters for pipeline work.",
   },
   {
     name: "Norton",
@@ -156,7 +156,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/norton.png",
     tagline: "Abrasives for cutting, grinding, and finishing",
     description:
-      "Norton, part of Saint-Gobain, makes cutting discs, grinding wheels, and finishing abrasives used to prep joints and dress welds. Fabrication, maintenance, and shipyard crews specify the range for metal removal that stays consistent from disc to disc. CISC carries Norton abrasives alongside the welding and cutting equipment those crews already run.",
+      "Norton abrasives for cutting, grinding, and finishing.",
   },
   {
     name: "HR Laser",
@@ -164,7 +164,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/hr-laser.png",
     tagline: "Handheld fiber-laser welding systems",
     description:
-      "HR Laser builds fiber-laser welders for shops that want faster joins on thin and medium sheet with less heat input than conventional MIG. Handheld and workstation formats cover both production cells and mobile repair. CISC introduces HR Laser systems to Philippine fabricators comparing laser welding with the arc processes they already use.",
+      "HR Laser welding equipment.",
   },
   {
     name: "Taiwan Plasma",
@@ -172,7 +172,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/taiwan-plasma.png",
     tagline: "Portable and CNC plasma cutting systems",
     description:
-      "Taiwan Plasma Corp. designs portable and CNC plasma cutters, including the Pla-Cut range used on plate and structural steel. The machines focus on stable cutting current and torch setups that hold up in daily shop use. CISC supplies Taiwan Plasma equipment to contractors and fabricators who need air-plasma cutting without a full CNC profiling cell.",
+      "Taiwan Plasma portable and CNC air-plasma cutters, including the Pla-Cut range, for plate cutting with a stable cutting arc.",
   },
   {
     name: "Axxair",
@@ -180,7 +180,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/axxair.png",
     tagline: "Orbital cutting, beveling, and tube welding",
     description:
-      "Axxair designs orbital machines that cut, bevel, square, and TIG-weld tube and pipe to a repeatable geometry. Process-piping, sanitary stainless, and heat-exchanger shops use the equipment where fit-up has to stay consistent from joint to joint. CISC provides Axxair orbital systems to Philippine mechanical contractors building high-spec tubular assemblies.",
+      "Axxair orbital cutting, beveling, and welding equipment used in aerospace, semiconductor, pharmaceutical, and food industries.",
   },
   {
     name: "Max Photonics",
@@ -188,7 +188,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/max-photonics.png",
     tagline: "Fiber-laser sources for welding and cutting",
     description:
-      "Max Photonics manufactures fiber-laser sources used in handheld welders and CNC cutting machines. Shops specify the modules when they want compact laser power that integrates into existing production equipment. CISC offers Max Photonics laser technology as part of a wider welding and cutting lineup for customers adding laser processes.",
+      "Laser equipment brand. Products coming soon; contact us for details.",
   },
 ];
 
