@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import CategoryCards from "../components/CategoryCards.astro";
 import BrandCards from "../components/BrandCards.astro";
 import { categories } from "../data/categories";
-import { brands } from "../data/brands";
+import { homepageBrands } from "../data/brands";
 ---
 
 <BaseLayout
@@ -105,7 +105,7 @@ import { brands } from "../data/brands";
             performance.
           </p>
         </div>
-        <BrandCards brands={brands} />
+        <BrandCards brands={homepageBrands} />
       </div>
     </section>
 
