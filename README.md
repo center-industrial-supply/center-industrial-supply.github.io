@@ -2,7 +2,8 @@
 
 Static rebuild of [centerindustrial.com](https://centerindustrial.com) from the Wayback Machine archive (snapshot `20250404141503`, April 4, 2025).
 
-Live site: https://center-industrial-supply.github.io
+Public URL (until DNS cutover): https://center-industrial-supply.github.io  
+Cloudflare Pages production: https://cisc-6o4.pages.dev/
 
 ## Framework: Astro
 
@@ -32,7 +33,7 @@ src/
     ProductLayout.astro    # Single product pages
     CategoryLayout.astro   # Category listing pages
   lib/                     # Build-time utilities
-  pages/                   # Route entry points (home, about, dynamic routes)
+  pages/                   # Route entry points (home, about, 404, dynamic routes)
 public/
   assets/                  # CSS, JS
   images/                  # Product, category, and brand images (preferred for new assets)
@@ -120,6 +121,56 @@ Agent conventions (image paths, content model, skills): [agents.md](agents.md).
 
 ## Deployment
 
-GitHub Actions (`.github/workflows/deploy.yml`) builds with `npm run build` and deploys the `dist/` folder to GitHub Pages on every push to `main`.
+Cloudflare Pages project **`cisc`** (Ryze Ventures account) is the production host for this site. GitHub Pages remains enabled as a fallback until the DNS cutover in CI-44.
 
-Pull requests also get a Cloudflare Pages preview. Prefer the **Branch Preview URL** from the Cloudflare bot comment (`https://<sanitized-branch>.cisc-6o4.pages.dev`) when sharing a PR. Agents should always include that PR env link (see [agents.md](agents.md)).
+Canonical URLs in `astro.config.mjs` stay on `https://center-industrial-supply.github.io` until that cutover. Do not change DNS or the `site` value as part of routine deploys.
+
+### Cloudflare Pages production
+
+| Setting | Value |
+|---------|--------|
+| Project | `cisc` |
+| Production URL | https://cisc-6o4.pages.dev/ |
+| Production branch | `main` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Node | `NODE_VERSION=22` (site requires Node `>=22.12.0`) |
+| Custom domains | none yet (`cisc` has no custom domain) |
+
+Every push to `main` triggers a production build. Confirm the live deployment matches the current head of `main`:
+
+1. Open the Cloudflare dashboard → **Workers & Pages** → **cisc** → **Deployments**.
+2. Check that the current Production deployment is successful and that its commit SHA matches `git rev-parse origin/main`.
+3. Spot-check https://cisc-6o4.pages.dev/ and a few inner pages.
+
+Unknown paths and missing assets return HTTP 404 using `src/pages/404.astro` (built to `dist/404.html`). Legacy static pages such as `/cart/` and `/feed/` continue to be served from `public/`.
+
+### Rollback
+
+To restore a previous successful Cloudflare production deployment:
+
+1. In the Cloudflare dashboard, go to **Workers & Pages** → **cisc** → **Deployments**.
+2. Open **All deployments**, find the last known-good **Production** deployment, open its actions menu, and choose **Rollback to this deployment**.
+3. Confirm the dialog. Preview deployments cannot be rollback targets.
+4. Recheck https://cisc-6o4.pages.dev/ after the rollback.
+
+Keep GitHub Pages available while investigating. Do not change DNS as part of a rollback.
+
+### GitHub Pages fallback
+
+GitHub Actions (`.github/workflows/deploy.yml`) still builds with `npm run build` and deploys the `dist/` folder to GitHub Pages on every push to `main`. The public URL remains https://center-industrial-supply.github.io until CI-44.
+
+### Pull request previews
+
+Cloudflare Pages creates a preview for every non-production branch (`preview_deployment_setting: all`). Prefer the **Branch Preview URL** from the Cloudflare bot comment (`https://<sanitized-branch>.cisc-6o4.pages.dev`) when sharing a PR. Agents should always include that PR env link (see [agents.md](agents.md)).
+
+Preview responses include `x-robots-tag: noindex`. Creating or updating a preview does not change the production deployment at https://cisc-6o4.pages.dev/.
+
+If a preview fails:
+
+1. Open the PR and read the **Cloudflare Pages** check plus the `cloudflare-workers-and-pages` bot comment.
+2. In Cloudflare, open **cisc** → **Deployments**, select the failed preview, and read the build log.
+3. Confirm the build command is `npm run build`, the output directory is `dist`, `NODE_VERSION=22`, and Git LFS images were checked out as real binaries.
+4. Retry the deployment from the Cloudflare dashboard after fixing the cause. Do not create a second Pages project.
+
+Existing preview URLs stay reachable after a PR is closed or merged. Preview retention is unchanged; whether to clean those deployments up is still an open question.

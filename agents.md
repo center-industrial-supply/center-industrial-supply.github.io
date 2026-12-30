@@ -6,7 +6,7 @@ Instructions for AI agents working in this repository.
 
 - **Framework:** [Astro](https://astro.build) static site generator
 - **Content:** Markdown with YAML frontmatter in `src/content/`
-- **Deploy:** GitHub Pages via GitHub Actions (`npm run build` → `dist/`)
+- **Deploy:** Cloudflare Pages project `cisc` (`npm run build` → `dist/`) is the production host at https://cisc-6o4.pages.dev/. GitHub Pages via GitHub Actions remains the public URL and fallback until the CI-44 DNS cutover. Canonical `site` stays `https://center-industrial-supply.github.io` until that cutover. Do not change DNS.
 
 ## Image assets (no WordPress paths)
 
@@ -88,9 +88,17 @@ images:
 ---
 ```
 
+## Production deploys and rollback
+
+Cloudflare Pages project `cisc` builds `main` to https://cisc-6o4.pages.dev/. Build command `npm run build`, output `dist`, `NODE_VERSION=22`. After a merge, confirm the current Production deployment commit matches the head of `main`.
+
+To roll back: Cloudflare dashboard → **Workers & Pages** → **cisc** → **Deployments** → choose a previous successful **Production** deployment → **Rollback to this deployment**. Do not change DNS. GitHub Pages stays available as a fallback.
+
+Unknown paths must return HTTP 404. The site 404 page is `src/pages/404.astro`.
+
 ## Pull request previews
 
-Every PR gets a Cloudflare Pages preview for the `cisc` project. The Cloudflare bot comments both URLs on the PR:
+Every PR gets a Cloudflare Pages preview for the `cisc` project. Previews are enabled for all non-production branches. The Cloudflare bot comments both URLs on the PR:
 
 | URL | Pattern | Use |
 |-----|---------|-----|
@@ -104,6 +112,10 @@ How to get it:
 1. Open or update the PR, then wait for the `Cloudflare Pages` check and the `cloudflare-workers-and-pages` comment.
 2. Read it with `gh pr view <n> --json comments` and use the **Branch Preview URL**.
 3. If the comment is not up yet, wait and retry. Do not invent or guess the hostname.
+
+Preview responses include `x-robots-tag: noindex`. A preview deploy must not change production.
+
+If a preview fails, inspect the Cloudflare Pages check, the bot comment, and the `cisc` deployment log. Confirm `npm run build`, `dist`, Node 22, and real Git LFS binaries. Fix the existing `cisc` project; do not add a second preview system. Preview retention after PR close/merge is unchanged.
 
 ## Commands
 
