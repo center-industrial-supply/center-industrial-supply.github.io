@@ -156,7 +156,7 @@ export const brands: Brand[] = [
     logo: "/images/brands/norton.png",
     tagline: "Abrasives for cutting, grinding, and finishing",
     description:
-      "Norton abrasives for cutting, grinding, and finishing.",
+      "Norton abrasives.",
   },
   {
     name: "HR Laser",
