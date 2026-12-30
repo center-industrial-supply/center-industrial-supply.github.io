@@ -174,3 +174,17 @@ If a preview fails:
 4. Retry the deployment from the Cloudflare dashboard after fixing the cause. Do not create a second Pages project.
 
 Existing preview URLs stay reachable after a PR is closed or merged. Preview retention is unchanged; whether to clean those deployments up is still an open question.
+
+### Verify a deployment
+
+```bash
+# Production host
+curl -I https://cisc-6o4.pages.dev/
+curl -I https://cisc-6o4.pages.dev/about-us/
+curl -I https://cisc-6o4.pages.dev/this-page-should-not-exist/
+
+# Branch preview from the Cloudflare bot comment
+curl -I https://<sanitized-branch>.cisc-6o4.pages.dev/
+```
+
+Known pages should return HTTP 200. Unknown pages and missing assets should return HTTP 404 and the custom 404 page, not the homepage. Preview responses should include `x-robots-tag: noindex`.
