@@ -116,10 +116,28 @@ h1, h2, h3, h4 {
   gap: 1rem;
 }
 
+.cisc-logo {
+  color: var(--cisc-navy);
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+
 .cisc-logo img {
   height: 42px;
   width: auto;
+  max-width: 100%;
   object-fit: contain;
+}
+
+/* White silhouette when the same wordmark sits on a dark header/hero. */
+.cisc-logo--on-dark {
+  color: var(--cisc-white);
+}
+
+.cisc-logo--on-dark img {
+  filter: brightness(0) invert(1);
 }
 
 .cisc-nav {
@@ -1250,6 +1268,15 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 768px) {
+  .cisc-logo {
+    max-width: calc(100% - 3.25rem);
+  }
+
+  .cisc-logo img {
+    height: auto;
+    max-height: 42px;
+  }
+
   .cisc-menu-toggle {
     display: block;
   }
@@ -1272,7 +1299,7 @@ h1, h2, h3, h4 {
   }
 
   .cisc-nav {
-    position: relative;
+    position: static;
   }
 
   .cisc-nav__dropdown-menu {
