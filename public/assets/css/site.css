@@ -120,12 +120,14 @@ h1, h2, h3, h4 {
   color: var(--cisc-navy);
   display: inline-flex;
   align-items: center;
-  flex-shrink: 0;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .cisc-logo img {
   height: 42px;
   width: auto;
+  max-width: 100%;
   object-fit: contain;
 }
 
@@ -1266,6 +1268,15 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 768px) {
+  .cisc-logo {
+    max-width: calc(100% - 3.25rem);
+  }
+
+  .cisc-logo img {
+    height: auto;
+    max-height: 42px;
+  }
+
   .cisc-menu-toggle {
     display: block;
   }
