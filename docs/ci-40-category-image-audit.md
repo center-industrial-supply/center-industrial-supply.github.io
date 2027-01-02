@@ -37,7 +37,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | Category | Current image | Verdict | Reason |
 |----------|---------------|---------|--------|
 | Gas Welding and Cutting Apparatus | `/images/categories/subcategories/gas-welding-and-cutting-apparatus.jpg` | mismatch → replaced | Was a CNC plasma or laser torch cutting plate. Now the Wilson KHTB-23E gas welding and cutting kit catalog photo (`public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg`). |
-| MIG/MAG Welding Equipment | `/images/categories/subcategories/mig-mag-welding-equipment.jpg` | mismatch | Stick electrode holder and rod, which is MMA, not MIG/MAG. |
+| MIG/MAG Welding Equipment | `/images/categories/subcategories/mig-mag-welding-equipment.jpg` | mismatch → replaced | Was a stick electrode holder and rod. Now the Aotai MIG350i catalog photo (`public/images/products/aotai-mig350i/Aotai-Aotai-MIG350i.png`). |
 | MMA Welding Equipment | `/images/categories/subcategories/mma-welding-equipment.jpg` | mismatch | TIG torch and filler rod, not stick/MMA. |
 | Multi-Process Welding Equipment | `/images/categories/subcategories/multi-process-welding.jpg` | mismatch | CNC plasma cutting a beam, not a multi-process welder. |
 | Plasma Arc Cutting Equipment | `/images/categories/subcategories/plasma-arc-cutting-equipment.jpg` | borderline | CNC plasma table is plasma cutting, but this subcategory is the portable plasma cutters; CNC plasma belongs under Cutting & Drilling. |
@@ -119,5 +119,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 5 | Stud Welding Equipment | `public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png` |
 | 6 | Induction Heating Machine | `public/images/products/powerduction-37lg/GYS-Powerduction-37LG.png` |
 | 7 | Gas Welding and Cutting Apparatus | `public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg` |
+| 8 | MIG/MAG Welding Equipment | `public/images/products/aotai-mig350i/Aotai-Aotai-MIG350i.png` |
 
 All other mismatches and borderline cases stay listed for a later pass.
