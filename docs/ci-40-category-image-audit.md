@@ -6,6 +6,15 @@ Verdicts: **fit**, **borderline**, **mismatch**.
 
 Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay on the borderline list.
 
+## Summary
+
+| Verdict | Count |
+|---------|------:|
+| fit | 9 |
+| borderline | 6 |
+| mismatch | 28 |
+| **Total** | **43** |
+
 ## Top-level categories (12)
 
 | Category | Current image | Verdict | Reason |
@@ -23,9 +32,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | Welding & Cutting Torch | `/images/categories/welding-and-cutting-torch.jpg` | borderline | Mechanized cutting torch in action is torch-related, but the catalog items are handheld MIG torches. |
 | Stud Welding Equipment | `/images/categories/stud-welding-equipment.jpg` | mismatch | Generic handheld arc weld on a fixture plate; no stud gun, stud, or ferrule is visible. |
 
-Top-level counts so far: fit 5, borderline 2, mismatch 5.
-
-## Standard Equipment and Welding Automation subcategories (11)
+## Standard Equipment subcategories (6)
 
 | Category | Current image | Verdict | Reason |
 |----------|---------------|---------|--------|
@@ -35,12 +42,70 @@ Top-level counts so far: fit 5, borderline 2, mismatch 5.
 | Multi-Process Welding Equipment | `/images/categories/subcategories/multi-process-welding.jpg` | mismatch | CNC plasma cutting a beam, not a multi-process welder. |
 | Plasma Arc Cutting Equipment | `/images/categories/subcategories/plasma-arc-cutting-equipment.jpg` | borderline | CNC plasma table is plasma cutting, but this subcategory is the portable plasma cutters; CNC plasma belongs under Cutting & Drilling. |
 | TIG Welding Equipment | `/images/categories/subcategories/tig-welding-equipment.jpg` | fit | Welder in a helmet running a TIG-style torch with a bright arc. |
+
+## Welding Automation subcategories (5)
+
+| Category | Current image | Verdict | Reason |
+|----------|---------------|---------|--------|
 | Submerged Arc Welding Equipment | `/images/categories/subcategories/submerged-arc-welding-equipment.jpg` | mismatch | Open-arc handheld weld on square tube; submerged arc keeps the arc under flux. |
 | Column & Boom | `/images/categories/subcategories/column-and-booms.jpg` | mismatch | Factory hall with an overhead crane, not a welding column and boom. |
 | Gantries | `/images/categories/subcategories/gantries.jpg` | mismatch | Process piping, valves, and pumps, not a welding gantry. |
 | Tank Welders | `/images/categories/subcategories/tank-welders.jpg` | mismatch | Manual welder on a steel structure outdoors, not a tank-welding tractor or carriage. |
 | MIG/FCAW Welding Carriages | `/images/categories/subcategories/mig-fcaw-welding-carriages.jpg` | mismatch | Handheld MIG weld; no travel carriage or tractor is visible. |
 
-## Remaining subcategories
+## Robot Systems subcategories (3)
 
-Pending visual inspection.
+| Category | Current image | Verdict | Reason |
+|----------|---------------|---------|--------|
+| Welding Robots | `/images/categories/subcategories/welding-robots.jpg` | borderline | Industrial robot cell is related, but the arm has a gripper, not a welding torch. |
+| Robots for Spot Welding & Material Handling | `/images/categories/subcategories/robots-for-spot-welding-material-handling.jpg` | mismatch | CNC plate cutting machine in a shop, not a spot-welding or material-handling robot. |
+| Positioners | `/images/categories/subcategories/positioners.jpg` | mismatch | Stainless process piping, not a welding positioner. |
+
+## CNC Cutting & Drilling subcategories (4)
+
+| Category | Current image | Verdict | Reason |
+|----------|---------------|---------|--------|
+| CNC Laser Cutting Machines | `/images/categories/subcategories/cnc-laser-cutting-machines.jpg` | fit | CNC laser cutting head working plate on a slat table. |
+| CNC Plasma Cutting Machines | `/images/categories/subcategories/cnc-cutting-machines.jpg` | mismatch | Bodor laser cutting head on plate, not a plasma torch. |
+| CNC Plate Drilling Machines | `/images/categories/subcategories/cnc-plate-drilling-machines.jpg` | borderline | Manual drill press on a small plate; not a CNC plate drilling machine. |
+| CNC Beam Drilling & Cutting Machines | `/images/categories/subcategories/cnc-beam-drilling-cutting-machines.jpg` | mismatch | Finished steel truss against the sky, not a beam drilling or cutting machine. |
+
+## PPE subcategories (5)
+
+| Category | Current image | Verdict | Reason |
+|----------|---------------|---------|--------|
+| Air Filter Mask | `/images/categories/subcategories/airfiltermask.jpg` | fit | Worker wearing a half-face respirator with filter cartridges. |
+| Fire Blanket | `/images/categories/subcategories/fire-blankets.jpg` | mismatch | Gold emergency mylar space blanket outdoors, not a welding fire blanket. |
+| Safety Spectacles | `/images/categories/subcategories/safety-spectacles.jpg` | borderline | Safety glasses are in the background; the machine is the main subject. |
+| Welding Gloves | `/images/categories/subcategories/welding-gloves.jpg` | mismatch | Dark welding scene; gloves are not identifiable as the subject. |
+| Welding Helmet | `/images/categories/subcategories/welding-helmet-ppe-and-accessories.jpg` | fit | Welder lifting a welding helmet, with the helmet as the clear subject. |
+
+## Tube and Pipe subcategories (8)
+
+| Category | Current image | Verdict | Reason |
+|----------|---------------|---------|--------|
+| Exact Pipe Cutting Machines | `/images/categories/subcategories/exact-pipe-cutting-machines.jpg` | mismatch | Handheld angle grinder on plate, not an Exact pipe saw. |
+| Orbital Cutting Machines | `/images/categories/subcategories/orbital-cutting-machines.jpg` | mismatch | CNC plate cutting, not an orbital pipe cutter. |
+| Orbital Bevelling Machines | `/images/categories/subcategories/orbital-bevelling-machines.jpg` | mismatch | CNC plate cutting, not an orbital pipe beveler. |
+| Orbital Welding Machines | `/images/categories/subcategories/orbital-welding-machines.jpg` | mismatch | Manual TIG weld on a bracket, not an orbital pipe welder. |
+| I.D. Mount Pipe Bevelers | `/images/categories/subcategories/i-d-mount-pipe-bevelers.jpg` | mismatch | CNC laser or plasma plate cutting, not an ID-mount pipe beveler. |
+| O.D. Mount Pipe Beveling Machines | `/images/categories/subcategories/o-d-mount-pipe-beveling-machines.jpg` | mismatch | Handheld angle grinder, not an OD-mount pipe beveler. |
+| Pipe Cold Cutting Range 2-48 | `/images/categories/subcategories/pipe-cold-cutting-range-2-48.jpg` | mismatch | Angle grinder throwing sparks on a large pipe; cold cutting is a spark-free machine cut. |
+| Clamshell Pipe Cold Cutter Type DLW-HD 48-57 | `/images/categories/subcategories/clamshell-pipe-cold-cutter-type-dlw-hd-48-57.jpg` | mismatch | Workshop grinding at a bench, not a clamshell pipe cutter. |
+
+## Planned replacements this run (max 10)
+
+Homepage mismatches first, then the swapped Standard Equipment cards:
+
+1. `engine-driven-welder`
+2. `standard-equipment`
+3. `standard-welding-automation`
+4. `laser-welding`
+5. `stud-welding-equipment`
+6. `induction-heating-machine`
+7. `gas-welding-and-cutting-apparatus`
+8. `mig-mag-welding-equipment`
+9. `mma-welding-equipment`
+10. `fire-blankets`
+
+All other mismatches and borderline cases stay listed for a later pass.
