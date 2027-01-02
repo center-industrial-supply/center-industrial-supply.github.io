@@ -75,7 +75,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | Category | Current image | Verdict | Reason |
 |----------|---------------|---------|--------|
 | Air Filter Mask | `/images/categories/subcategories/airfiltermask.jpg` | fit | Worker wearing a half-face respirator with filter cartridges. |
-| Fire Blanket | `/images/categories/subcategories/fire-blankets.jpg` | mismatch | Gold emergency mylar space blanket outdoors, not a welding fire blanket. |
+| Fire Blanket | `/images/categories/subcategories/fire-blankets.jpg` | mismatch → replaced | Was a gold emergency mylar space blanket. Now the New Fire E-glass fire blanket catalog photo (`public/images/products/new-fire-fire-blanket/newfire-Fire-Blanket.png`). |
 | Safety Spectacles | `/images/categories/subcategories/safety-spectacles.jpg` | borderline | Safety glasses are in the background; the machine is the main subject. |
 | Welding Gloves | `/images/categories/subcategories/welding-gloves.jpg` | mismatch | Dark welding scene; gloves are not identifiable as the subject. |
 | Welding Helmet | `/images/categories/subcategories/welding-helmet-ppe-and-accessories.jpg` | fit | Welder lifting a welding helmet, with the helmet as the clear subject. |
@@ -121,5 +121,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 7 | Gas Welding and Cutting Apparatus | `public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg` |
 | 8 | MIG/MAG Welding Equipment | `public/images/products/aotai-mig350i/Aotai-Aotai-MIG350i.png` |
 | 9 | MMA Welding Equipment | `public/images/products/rogue-150i-180i-200i/ESAB-Rogue-150i-180i-200i.jpg` |
+| 10 | Fire Blanket | `public/images/products/new-fire-fire-blanket/newfire-Fire-Blanket.png` |
 
-All other mismatches and borderline cases stay listed for a later pass.
+This run replaced 10 clear mismatches. The other 18 mismatches and 6 borderline cases stay listed for a later pass.
