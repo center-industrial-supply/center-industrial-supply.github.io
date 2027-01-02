@@ -21,7 +21,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 |----------|---------------|---------|--------|
 | Standard Equipment | `/images/categories/standard-equipment.jpg` | mismatch | Used-tool flea market of mixed welders and scrap, not a clean view of gas, MMA, MIG/MAG, TIG, multi-process, or plasma equipment. |
 | Welding Consumables | `/images/categories/welding-consumables.jpg` | fit | Close-up of coiled welding wire, which matches filler-metal consumables. |
-| Engine Driven Welders | `/images/categories/engine-driven-welder.jpg` | mismatch | Atlas Copco portable air compressor on a job site, not an engine-driven welder. |
+| Engine Driven Welders | `/images/categories/engine-driven-welder.jpg` | mismatch → replaced | Was an Atlas Copco portable air compressor. Now the MOSA Magic Weld 200 catalog photo (`public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png`). |
 | Standard Welding Automation | `/images/categories/standard-welding-automation.jpg` | mismatch | Automotive body-shop robot line, not welding carriages, SAW, columns, gantries, or tank welders. |
 | Robot Systems | `/images/categories/robot-systems.jpg` | fit | Industrial robot arm with a welding torch over a metal fixture. |
 | CNC Cutting & Drilling Automation | `/images/categories/cutting-drilling-automation.jpg` | fit | CNC cutting head working a plate on a machine table. |
@@ -107,5 +107,11 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 8. `mig-mag-welding-equipment`
 9. `mma-welding-equipment`
 10. `fire-blankets`
+
+## Replacements completed this run
+
+| # | Category | Source catalog photo |
+|---|----------|----------------------|
+| 1 | Engine Driven Welders | `public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png` |
 
 All other mismatches and borderline cases stay listed for a later pass.
