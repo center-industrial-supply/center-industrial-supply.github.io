@@ -10,9 +10,9 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 
 | Verdict | Count |
 |---------|------:|
-| fit | 9 |
+| fit | 8 |
 | borderline | 6 |
-| mismatch | 28 |
+| mismatch | 29 |
 | **Total** | **43** |
 
 ## Top-level categories (12)
@@ -123,4 +123,4 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 9 | MMA Welding Equipment | `public/images/products/rogue-150i-180i-200i/ESAB-Rogue-150i-180i-200i.jpg` |
 | 10 | Fire Blanket | `public/images/products/new-fire-fire-blanket/newfire-Fire-Blanket.png` |
 
-This run replaced 10 clear mismatches. The other 18 mismatches and 6 borderline cases stay listed for a later pass.
+This run replaced 10 clear mismatches. The other 19 mismatches and 6 borderline cases stay listed for a later pass and are tracked in CI-61.
