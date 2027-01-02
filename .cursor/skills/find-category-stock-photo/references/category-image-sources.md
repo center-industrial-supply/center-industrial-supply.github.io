@@ -4,22 +4,22 @@ Royalty-free stock photos used for product category cards. Top-level and subcate
 
 ## Top-Level Categories
 
-All sourced from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license).
+Most cards still use [Unsplash](https://unsplash.com) photos under the [Unsplash License](https://unsplash.com/license). CI-40 replaced clear mismatches with catalog product photos already in this repository.
 
 | Category slug | File | Unsplash photo | Photographer | Subject |
 |---------------|------|----------------|--------------|---------|
-| `standard-equipment` | `standard-equipment.jpg` | [ekuWP0hcdKk](https://unsplash.com/photos/ekuWP0hcdKk) | zai Dan | Welding equipment in workshop |
+| `standard-equipment` | `standard-equipment.jpg` | Catalog: `public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png` | GYS | EASYMIG 180 MIG/MAG/MMA power source |
 | `welding-consumables` | `welding-consumables.jpg` | [9y6hRUIpifY](https://unsplash.com/photos/9y6hRUIpifY) | Sergio Rota | Steel wire coil / bobine |
-| `engine-driven-welder` | `engine-driven-welder.jpg` | [b574W0nYoyg](https://unsplash.com/photos/b574W0nYoyg) | Abhijith S Nair | Diesel generator |
-| `standard-welding-automation` | `standard-welding-automation.jpg` | [RWwaf60fw0w](https://unsplash.com/photos/RWwaf60fw0w) | Lilian Do Khac | Car assembly line with robotic arms |
+| `engine-driven-welder` | `engine-driven-welder.jpg` | Catalog: `public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png` | MOSA | Magic Weld 200 engine-driven welder |
+| `standard-welding-automation` | `standard-welding-automation.jpg` | Catalog: `public/images/products/versotrac-etw-1000-welding-tractor/ESAB-Versotrac-EWT-1000-Welding-Tractor.jpg` | ESAB | Versotrac EWT 1000 welding tractor |
 | `robot-systems` | `robot-systems.jpg` | [C9-7_QiJ52A](https://unsplash.com/photos/C9-7_QiJ52A) | Oso-rio | Robotic arm welding metal part |
 | `cutting-drilling-automation` | `cutting-drilling-automation.jpg` | [4enstJBOGww](https://unsplash.com/photos/4enstJBOGww) | Zoshua Colah | Industrial laser cutter on metal sheet |
 | `tube-and-pipe-cutting-and-welding-solutions` | `tube-and-pipe-cutting-and-welding-solutions.jpg` | [im7unQC9fUQ](https://unsplash.com/photos/im7unQC9fUQ) | xing bowen | Stack of metal pipes on factory line |
-| `induction-heating-machine` | `induction-heating-machine.jpg` | [hqHQkcDjrZs](https://unsplash.com/photos/hqHQkcDjrZs) | — | Metal furnace / iron scrap melting |
+| `induction-heating-machine` | `induction-heating-machine.jpg` | Catalog: `public/images/products/powerduction-37lg/GYS-Powerduction-37LG.png` | GYS | Powerduction 37LG induction heater |
 | `ppe-and-accessories` | `ppe-and-accessories.jpg` | [7gU8ssOTM8M](https://unsplash.com/photos/7gU8ssOTM8M) | Jimmy Nilsson Masth | Welder wearing welding helmet |
-| `laser-welding` | `laser-welding.jpg` | [_vM02FsfKfU](https://unsplash.com/photos/_vM02FsfKfU) | — | Industrial laser cutting machine on metal |
+| `laser-welding` | `laser-welding.jpg` | Catalog: `public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg` | Hgstar | SMART 3-in-1 laser welding machine |
 | `welding-and-cutting-torch` | `welding-and-cutting-torch.jpg` | [O3qXl6DdIm0](https://unsplash.com/photos/O3qXl6DdIm0) | Howard R Wheeler | Welder cutting metal with sparks |
-| `stud-welding-equipment` | `stud-welding-equipment.jpg` | [6Ips_2SI-qE](https://unsplash.com/photos/6Ips_2SI-qE) | — | Welder working on perforated metal sheet |
+| `stud-welding-equipment` | `stud-welding-equipment.jpg` | Catalog: `public/images/products/shear-stud-welder-st2500/IKING-IKING-ST-Series-Shear-Stud-Welding-Machine.jpg` | IKING | IKING ST-2500 shear stud welding machine |
 
 ## Subcategories
 
@@ -27,9 +27,9 @@ Stored at `public/images/categories/subcategories/{slug}.jpg`. Mostly [Unsplash]
 
 | Subcategory slug | Parent | Source | Subject |
 |------------------|--------|--------|---------|
-| `gas-welding-and-cutting-apparatus` | standard-equipment | [Ph91BWtr3mI](https://unsplash.com/photos/Ph91BWtr3mI) | Welder cutting metal with sparks |
-| `mig-mag-welding-equipment` | standard-equipment | [Wiu3w-99tNg](https://unsplash.com/photos/Wiu3w-99tNg) | Man using welding machine |
-| `mma-welding-equipment` | standard-equipment | [d9Xff2E37ak](https://unsplash.com/photos/d9Xff2E37ak) | Arc welding in workshop |
+| `gas-welding-and-cutting-apparatus` | standard-equipment | Catalog: `public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg` | Wilson gas welding and cutting kit |
+| `mig-mag-welding-equipment` | standard-equipment | Catalog: `public/images/products/aotai-mig350i/Aotai-Aotai-MIG350i.png` | Aotai MIG350i |
+| `mma-welding-equipment` | standard-equipment | Catalog: `public/images/products/rogue-150i-180i-200i/ESAB-Rogue-150i-180i-200i.jpg` | ESAB Rogue MMA power source |
 | `multi-process-welding` | standard-equipment | [9lHilIK182g](https://unsplash.com/photos/9lHilIK182g) | Welding machine equipment |
 | `plasma-arc-cutting-equipment` | standard-equipment | [gWjrBqTLREU](https://unsplash.com/photos/gWjrBqTLREU) | Machine cutting metal with sparks |
 | `tig-welding-equipment` | standard-equipment | [n1RJ7pXgGTE](https://unsplash.com/photos/n1RJ7pXgGTE) | TIG welder with helmet |
@@ -46,7 +46,7 @@ Stored at `public/images/categories/subcategories/{slug}.jpg`. Mostly [Unsplash]
 | `cnc-plate-drilling-machines` | cutting-drilling-automation | [5Wu96pC2qxE](https://unsplash.com/photos/5Wu96pC2qxE) | Drilling metal bar |
 | `cnc-beam-drilling-cutting-machines` | cutting-drilling-automation | [q0lzQOLYlHc](https://unsplash.com/photos/q0lzQOLYlHc) | Steel beams construction structure |
 | `airfiltermask` | ppe-and-accessories | [xnqyNSf0nck](https://unsplash.com/photos/xnqyNSf0nck) | Worker wearing respirator |
-| `fire-blankets` | ppe-and-accessories | [J0Tmo1_NPNo](https://unsplash.com/photos/J0Tmo1_NPNo) | Emergency safety blanket |
+| `fire-blankets` | ppe-and-accessories | Catalog: `public/images/products/new-fire-fire-blanket/newfire-Fire-Blanket.png` | New Fire E-glass fire blanket |
 | `safety-spectacles` | ppe-and-accessories | [Pexels 9242919](https://www.pexels.com/photo/steel-machine-equipment-beside-safety-glasses-on-a-metal-surface-9242919/) | Safety glasses on metal surface |
 | `welding-gloves` | ppe-and-accessories | [0G8M3LVT5Ds](https://unsplash.com/photos/0G8M3LVT5Ds) | Welder wearing mask and gloves |
 | `welding-helmet-ppe-and-accessories` | ppe-and-accessories | [c-vWdiICscA](https://unsplash.com/photos/c-vWdiICscA) | Auto-darkening welding helmet |
