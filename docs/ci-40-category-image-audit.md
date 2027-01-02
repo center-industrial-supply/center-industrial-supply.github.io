@@ -22,7 +22,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | Standard Equipment | `/images/categories/standard-equipment.jpg` | mismatch → replaced | Was a used-tool flea market of mixed welders and scrap. Now the GYS EASYMIG 180 catalog photo (`public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png`), a MIG/MAG/MMA power source. |
 | Welding Consumables | `/images/categories/welding-consumables.jpg` | fit | Close-up of coiled welding wire, which matches filler-metal consumables. |
 | Engine Driven Welders | `/images/categories/engine-driven-welder.jpg` | mismatch → replaced | Was an Atlas Copco portable air compressor. Now the MOSA Magic Weld 200 catalog photo (`public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png`). |
-| Standard Welding Automation | `/images/categories/standard-welding-automation.jpg` | mismatch | Automotive body-shop robot line, not welding carriages, SAW, columns, gantries, or tank welders. |
+| Standard Welding Automation | `/images/categories/standard-welding-automation.jpg` | mismatch → replaced | Was an automotive body-shop robot line. Now the ESAB Versotrac EWT 1000 welding tractor catalog photo (`public/images/products/versotrac-etw-1000-welding-tractor/ESAB-Versotrac-EWT-1000-Welding-Tractor.jpg`). |
 | Robot Systems | `/images/categories/robot-systems.jpg` | fit | Industrial robot arm with a welding torch over a metal fixture. |
 | CNC Cutting & Drilling Automation | `/images/categories/cutting-drilling-automation.jpg` | fit | CNC cutting head working a plate on a machine table. |
 | Tube and Pipe Cutting & Welding Solutions | `/images/categories/tube-and-pipe-cutting-and-welding-solutions.jpg` | borderline | Bundle of stainless tubes is related, but the card does not show cutting, bevelling, or orbital welding equipment. |
@@ -114,5 +114,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 |---|----------|----------------------|
 | 1 | Engine Driven Welders | `public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png` |
 | 2 | Standard Equipment | `public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png` |
+| 3 | Standard Welding Automation | `public/images/products/versotrac-etw-1000-welding-tractor/ESAB-Versotrac-EWT-1000-Welding-Tractor.jpg` |
 
 All other mismatches and borderline cases stay listed for a later pass.
