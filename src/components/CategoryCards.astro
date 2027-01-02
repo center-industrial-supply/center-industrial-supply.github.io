@@ -6,6 +6,10 @@ interface Props {
 }
 
 const { categories } = Astro.props;
+
+function countLabel(count: string): string {
+  return `${count} ${count === "1" ? "product" : "products"}`;
+}
 ---
 
 <div class="cisc-categories">
@@ -25,7 +29,7 @@ const { categories } = Astro.props;
           <h3>{category.name}</h3>
           <p>{category.description}</p>
           {category.count && (
-            <span class="cisc-category-card__count">{category.count} products</span>
+            <span class="cisc-category-card__count">{countLabel(category.count)}</span>
           )}
         </div>
       </a>
