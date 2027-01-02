@@ -19,7 +19,7 @@ Most cards still use [Unsplash](https://unsplash.com) photos under the [Unsplash
 | `ppe-and-accessories` | `ppe-and-accessories.jpg` | [7gU8ssOTM8M](https://unsplash.com/photos/7gU8ssOTM8M) | Jimmy Nilsson Masth | Welder wearing welding helmet |
 | `laser-welding` | `laser-welding.jpg` | Catalog: `public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg` | Hgstar | SMART 3-in-1 laser welding machine |
 | `welding-and-cutting-torch` | `welding-and-cutting-torch.jpg` | [O3qXl6DdIm0](https://unsplash.com/photos/O3qXl6DdIm0) | Howard R Wheeler | Welder cutting metal with sparks |
-| `stud-welding-equipment` | `stud-welding-equipment.jpg` | Catalog: `public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png` | IKING | Drawn-arc stud welder with studs and ferrules |
+| `stud-welding-equipment` | `stud-welding-equipment.jpg` | Catalog: `public/images/products/shear-stud-welder-st2500/IKING-IKING-ST-Series-Shear-Stud-Welding-Machine.jpg` | IKING | IKING ST-2500 shear stud welding machine |
 
 ## Subcategories
 
