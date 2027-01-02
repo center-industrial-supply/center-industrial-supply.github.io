@@ -16,7 +16,51 @@ npm install
 npm run dev      # local dev server at http://localhost:4321
 npm run build    # output to dist/
 npm run preview  # preview production build
+npm run check    # Astro type check
+npm run test:smoke  # smoke-test the dist/ build
+npm run ci       # check + build + LFS pointer check + smoke test
 ```
+
+## Checks
+
+Every pull request targeting `main`, and every push to `main`, runs the GitHub Actions workflow in [`.github/workflows/ci.yml`](.github/workflows/ci.yml). The job is named `ci`.
+
+On each run it:
+
+1. Checks out the repo with Git LFS (`lfs: true`)
+2. Sets up Node 22 with the npm cache
+3. Installs dependencies with `npm ci`
+4. Type-checks with `npx astro check`
+5. Builds the static site with `npm run build`
+6. Confirms image files are real binaries, not Git LFS pointers (`bash scripts/verify-not-lfs-pointers.sh`)
+7. Smoke-tests `dist/` (`npm run test:smoke`): `/`, `/about-us/`, `/contact-us/`, `/support/`, `/products/`, and `404.html` must exist, and every internal `href`/`src` in Astro-built HTML must resolve to a file in `dist/`
+
+External links (`https://`, `mailto:`, `tel:`) and in-page anchors are ignored. Legacy WordPress HTML copied from `public/` (for example `/cart/` and `/product-tag/`) is left out of the link scan; missing archive assets for those pages are listed in [BROKEN-ASSETS.md](BROKEN-ASSETS.md).
+
+The Cloudflare Pages Git integration for project `cisc` is the PR deploy. GitHub Actions does not publish a second preview. After you open or update a PR, wait for the **Cloudflare Pages** check and the `cloudflare-workers-and-pages` bot comment, then use the **Branch Preview URL** (`https://<sanitized-branch>.cisc-6o4.pages.dev`).
+
+### Run the checks locally
+
+```bash
+git lfs install && git lfs pull
+npm ci
+npm run ci
+```
+
+`npm run check`, `npm run build`, `bash scripts/verify-not-lfs-pointers.sh`, and `npm run test:smoke` can also be run on their own.
+
+### Read a failure
+
+Open the PR **Checks** tab and select the `ci` job. The failing step name tells you where to look:
+
+| Failed step | What it means | What to do |
+|-------------|---------------|------------|
+| Type check | `astro check` reported a type or Astro diagnostic error | Run `npm run check` locally and fix the file and line in the log |
+| Build site | `astro build` failed | Run `npm run build` and fix the import, content, or template error |
+| Verify image files are not LFS pointers | A `.jpg`/`.png` is still an LFS pointer | Run `git lfs pull`, confirm `file public/images/...` reports image data, and commit the real binary |
+| Smoke test | A required page is missing, or an internal link/image path does not exist in `dist/` | Run `npm run build && npm run test:smoke` and fix the path named in the error |
+
+If the **Cloudflare Pages** check fails, read that check, the bot comment, and the `cisc` deployment log. The preview URL is only valid after that check succeeds.
 
 ### Project structure
 
