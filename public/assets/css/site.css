@@ -457,21 +457,6 @@ h1, h2, h3, h4 {
   overflow: hidden;
 }
 
-.cisc-category-card h3,
-.cisc-category-card p,
-.cisc-category-card__count {
-  margin-left: 1.5rem;
-  margin-right: 1.5rem;
-}
-
-.cisc-category-card h3 {
-  margin-top: 1rem;
-}
-
-.cisc-category-card__count {
-  margin-bottom: 1.5rem;
-}
-
 .cisc-category-card:hover {
   box-shadow: var(--shadow-md);
   border-color: var(--cisc-teal);
@@ -497,6 +482,14 @@ h1, h2, h3, h4 {
   transform: scale(1.03);
 }
 
+.cisc-category-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.5rem 1.5rem;
+  flex: 1;
+}
+
 .cisc-category-card h3 {
   font-size: 1.05rem;
   margin: 0;
@@ -516,6 +509,7 @@ h1, h2, h3, h4 {
   color: var(--cisc-teal);
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  margin-top: 0.4rem;
 }
 
 .cisc-brand-grid {
