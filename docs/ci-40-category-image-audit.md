@@ -30,7 +30,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | PPE & Welding Accessories | `/images/categories/ppe-and-accessories.jpg` | fit | Welder in helmet, jacket, and gloves in a fabrication shop. |
 | Laser Welding | `/images/categories/laser-welding.jpg` | mismatch → replaced | Was the same CNC laser cutting machine used on the cutting category. Now the Hgstar SMART 3-in-1 laser welding machine catalog photo (`public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg`). |
 | Welding & Cutting Torch | `/images/categories/welding-and-cutting-torch.jpg` | borderline | Mechanized cutting torch in action is torch-related, but the catalog items are handheld MIG torches. |
-| Stud Welding Equipment | `/images/categories/stud-welding-equipment.jpg` | mismatch | Generic handheld arc weld on a fixture plate; no stud gun, stud, or ferrule is visible. |
+| Stud Welding Equipment | `/images/categories/stud-welding-equipment.jpg` | mismatch → replaced | Was a generic handheld arc weld with no stud gun or studs. Now the IKING ST-2500 drawn-arc stud welder catalog photo (`public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png`), cropped to the machine, gun, studs, and ferrules. |
 
 ## Standard Equipment subcategories (6)
 
@@ -116,5 +116,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 2 | Standard Equipment | `public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png` |
 | 3 | Standard Welding Automation | `public/images/products/versotrac-etw-1000-welding-tractor/ESAB-Versotrac-EWT-1000-Welding-Tractor.jpg` |
 | 4 | Laser Welding | `public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg` |
+| 5 | Stud Welding Equipment | `public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png` |
 
 All other mismatches and borderline cases stay listed for a later pass.
