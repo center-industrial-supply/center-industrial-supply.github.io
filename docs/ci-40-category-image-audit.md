@@ -19,7 +19,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 
 | Category | Current image | Verdict | Reason |
 |----------|---------------|---------|--------|
-| Standard Equipment | `/images/categories/standard-equipment.jpg` | mismatch | Used-tool flea market of mixed welders and scrap, not a clean view of gas, MMA, MIG/MAG, TIG, multi-process, or plasma equipment. |
+| Standard Equipment | `/images/categories/standard-equipment.jpg` | mismatch → replaced | Was a used-tool flea market of mixed welders and scrap. Now the GYS EASYMIG 180 catalog photo (`public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png`), a MIG/MAG/MMA power source. |
 | Welding Consumables | `/images/categories/welding-consumables.jpg` | fit | Close-up of coiled welding wire, which matches filler-metal consumables. |
 | Engine Driven Welders | `/images/categories/engine-driven-welder.jpg` | mismatch → replaced | Was an Atlas Copco portable air compressor. Now the MOSA Magic Weld 200 catalog photo (`public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png`). |
 | Standard Welding Automation | `/images/categories/standard-welding-automation.jpg` | mismatch | Automotive body-shop robot line, not welding carriages, SAW, columns, gantries, or tank welders. |
@@ -113,5 +113,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | # | Category | Source catalog photo |
 |---|----------|----------------------|
 | 1 | Engine Driven Welders | `public/images/products/magic-weld-200-2/MOSA-MAGIC-WELD-200.png` |
+| 2 | Standard Equipment | `public/images/products/easymig-180-4-xl/GYS-EASYMIG-180-4-XL.png` |
 
 All other mismatches and borderline cases stay listed for a later pass.
