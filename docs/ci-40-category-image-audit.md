@@ -26,7 +26,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 | Robot Systems | `/images/categories/robot-systems.jpg` | fit | Industrial robot arm with a welding torch over a metal fixture. |
 | CNC Cutting & Drilling Automation | `/images/categories/cutting-drilling-automation.jpg` | fit | CNC cutting head working a plate on a machine table. |
 | Tube and Pipe Cutting & Welding Solutions | `/images/categories/tube-and-pipe-cutting-and-welding-solutions.jpg` | borderline | Bundle of stainless tubes is related, but the card does not show cutting, bevelling, or orbital welding equipment. |
-| Induction Heating Machine | `/images/categories/induction-heating-machine.jpg` | mismatch | Foundry ladle pouring molten metal, not an induction heater used for pre-heat or post-heat. |
+| Induction Heating Machine | `/images/categories/induction-heating-machine.jpg` | mismatch → replaced | Was a foundry ladle pouring molten metal. Now the GYS Powerduction 37LG catalog photo (`public/images/products/powerduction-37lg/GYS-Powerduction-37LG.png`). |
 | PPE & Welding Accessories | `/images/categories/ppe-and-accessories.jpg` | fit | Welder in helmet, jacket, and gloves in a fabrication shop. |
 | Laser Welding | `/images/categories/laser-welding.jpg` | mismatch → replaced | Was the same CNC laser cutting machine used on the cutting category. Now the Hgstar SMART 3-in-1 laser welding machine catalog photo (`public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg`). |
 | Welding & Cutting Torch | `/images/categories/welding-and-cutting-torch.jpg` | borderline | Mechanized cutting torch in action is torch-related, but the catalog items are handheld MIG torches. |
@@ -117,5 +117,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 3 | Standard Welding Automation | `public/images/products/versotrac-etw-1000-welding-tractor/ESAB-Versotrac-EWT-1000-Welding-Tractor.jpg` |
 | 4 | Laser Welding | `public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg` |
 | 5 | Stud Welding Equipment | `public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png` |
+| 6 | Induction Heating Machine | `public/images/products/powerduction-37lg/GYS-Powerduction-37LG.png` |
 
 All other mismatches and borderline cases stay listed for a later pass.
