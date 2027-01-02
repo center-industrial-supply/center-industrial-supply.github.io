@@ -36,7 +36,7 @@ Replacement cap for this run: at most 10 clear mismatches. Remaining issues stay
 
 | Category | Current image | Verdict | Reason |
 |----------|---------------|---------|--------|
-| Gas Welding and Cutting Apparatus | `/images/categories/subcategories/gas-welding-and-cutting-apparatus.jpg` | mismatch | CNC plasma or laser torch cutting plate; no oxy-fuel torch, regulator, hose, or flashback arrestor. |
+| Gas Welding and Cutting Apparatus | `/images/categories/subcategories/gas-welding-and-cutting-apparatus.jpg` | mismatch → replaced | Was a CNC plasma or laser torch cutting plate. Now the Wilson KHTB-23E gas welding and cutting kit catalog photo (`public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg`). |
 | MIG/MAG Welding Equipment | `/images/categories/subcategories/mig-mag-welding-equipment.jpg` | mismatch | Stick electrode holder and rod, which is MMA, not MIG/MAG. |
 | MMA Welding Equipment | `/images/categories/subcategories/mma-welding-equipment.jpg` | mismatch | TIG torch and filler rod, not stick/MMA. |
 | Multi-Process Welding Equipment | `/images/categories/subcategories/multi-process-welding.jpg` | mismatch | CNC plasma cutting a beam, not a multi-process welder. |
@@ -118,5 +118,6 @@ Homepage mismatches first, then the swapped Standard Equipment cards:
 | 4 | Laser Welding | `public/images/products/hgstar-smart-3-in-1-laser-welding-machine/Hgstar-HGSTAR-SMART-3-in-1-Laser-Welding-Machine.jpg` |
 | 5 | Stud Welding Equipment | `public/images/products/iking-shear-connector/IKING-IKING-SHEAR-CONNECTOR.png` |
 | 6 | Induction Heating Machine | `public/images/products/powerduction-37lg/GYS-Powerduction-37LG.png` |
+| 7 | Gas Welding and Cutting Apparatus | `public/images/products/gas-welding-cutting-kit-khtb-23e/Wilson-Gas-Welding-Cutting-Kit-KHTB-23E.jpg` |
 
 All other mismatches and borderline cases stay listed for a later pass.
