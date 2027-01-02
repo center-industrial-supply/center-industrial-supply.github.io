@@ -5,13 +5,15 @@ export interface Brand {
   logo: string;
   description: string;
   tagline: string;
+  /** When false, the brand page stays available but the homepage grid omits the card. */
+  showOnHomepage?: boolean;
 }
 
 export const brands: Brand[] = [
   {
     name: "ESAB",
     slug: "esab",
-    logo: "/images/brands/esab.svg",
+    logo: "/images/brands/esab.png",
     tagline: "Global welding and cutting leader",
     description:
       "ESAB brings together a century of welding innovation under one name. From portable inverter machines to automated fabrication systems, their equipment is built for shops that demand repeatable quality. CISC supplies ESAB power sources, consumables, and PPE for shipbuilding, heavy fabrication, and maintenance teams across the Philippines.",
@@ -27,7 +29,7 @@ export const brands: Brand[] = [
   {
     name: "OTC",
     slug: "otc",
-    logo: "/images/brands/otc.svg",
+    logo: "/images/brands/otc.png",
     tagline: "Robotics and arc welding precision",
     description:
       "OTC DAIHEN specializes in arc welding automation and high-precision robotic cells used in automotive and appliance manufacturing worldwide. Their controllers integrate cleanly with production lines and support complex multi-pass routines. CISC represents OTC robotic systems and welding power sources for customers exploring semi-automated or fully robotic welding solutions.",
@@ -71,6 +73,7 @@ export const brands: Brand[] = [
     tagline: "Engine-driven power where the grid cannot reach",
     description:
       "MOSA produces engine-driven welding generators and auxiliary power units built for construction sites, pipelines, and remote maintenance work. Their diesel and petrol sets combine welding output with AC power for tools and lighting on location. CISC supplies MOSA engine drives to contractors and utilities that weld and work far from permanent electrical infrastructure.",
+    showOnHomepage: false,
   },
   {
     name: "Shindaiwa",
@@ -83,10 +86,11 @@ export const brands: Brand[] = [
   {
     name: "Weldflame",
     slug: "weldflame",
-    logo: "",
+    logo: "/images/brands/weldflame.jpg",
     tagline: "Gas cutting and beveling tools that travel well",
     description:
       "Weldflame produces portable gas cutting machines, pipe bevelers, and magnetic track cutters used on pipelines, tanks, and structural steel in the field. Their equipment is valued for simple setup and consistent travel speed on curved and flat workpieces alike. CISC distributes Weldflame cutting and beveling tools to fitters and maintenance teams working on-site across the archipelago.",
+    showOnHomepage: false,
   },
   {
     name: "Wilson",
@@ -95,6 +99,7 @@ export const brands: Brand[] = [
     tagline: "Gas apparatus and torch components you can trust",
     description:
       "Wilson manufactures regulators, flowmeters, torch handles, and gas apparatus components that keep oxy-fuel and shielding-gas systems running safely. Their products meet recognized industrial standards and are widely used in combination with cutting and welding setups. CISC carries Wilson gas equipment and torch parts for shops maintaining legacy oxy-fuel rigs and modern MIG/TIG installations.",
+    showOnHomepage: false,
   },
   {
     name: "Hgstar",
@@ -103,6 +108,7 @@ export const brands: Brand[] = [
     tagline: "Specialized welding and cutting consumables",
     description:
       "Hgstar supplies welding and cutting consumables tailored for specific processes and base materials used in fabrication and repair work. From contact tips and nozzles to specialty accessories, their catalog supports shops that want consistent spare-part availability alongside their primary equipment. CISC offers Hgstar consumables as part of a complete supply solution for ongoing production needs.",
+    showOnHomepage: false,
   },
   {
     name: "IKING",
@@ -120,7 +126,73 @@ export const brands: Brand[] = [
     description:
       "Exact manufactures portable pipe saws and preparation tools that give fitters square, burr-free cuts on stainless, carbon steel, and alloy pipe in tight spaces. Battery-powered and pneumatic options reduce setup time compared with traditional abrasive methods. CISC provides Exact pipe cutting tools to mechanical contractors and process piping teams working in refineries, power plants, and commercial builds.",
   },
+  {
+    name: "JFY",
+    slug: "jfy",
+    logo: "/images/brands/jfy.png",
+    tagline: "Sheet-metal forming and cutting machines",
+    description:
+      "JFY is a member of the TRUMPF Group. The brand covers bending, punching, shearing, and CNC laser machines.",
+  },
+  {
+    name: "Weldmax",
+    slug: "weldmax",
+    logo: "/images/brands/weldmax.png",
+    tagline: "MIG wire for everyday fabrication",
+    description:
+      "Weldmax flux-cored MIG wire.",
+  },
+  {
+    name: "DWT",
+    slug: "dwt",
+    logo: "/images/brands/dwt.png",
+    tagline: "Portable pipe beveling and cold cutting",
+    description:
+      "DWT pipe bevelers and cold cutters for pipeline work.",
+  },
+  {
+    name: "Norton",
+    slug: "norton",
+    logo: "/images/brands/norton.png",
+    tagline: "Abrasives for cutting, grinding, and finishing",
+    description:
+      "Norton abrasives.",
+  },
+  {
+    name: "HR Laser",
+    slug: "hr-laser",
+    logo: "/images/brands/hr-laser.png",
+    tagline: "Handheld fiber-laser welding systems",
+    description:
+      "HR Laser welding equipment.",
+  },
+  {
+    name: "Taiwan Plasma",
+    slug: "taiwan-plasma",
+    logo: "/images/brands/taiwan-plasma.png",
+    tagline: "Portable and CNC plasma cutting systems",
+    description:
+      "Taiwan Plasma portable and CNC air-plasma cutters, including the Pla-Cut range, for plate cutting with a stable cutting arc.",
+  },
+  {
+    name: "Axxair",
+    slug: "axxair",
+    logo: "/images/brands/axxair.png",
+    tagline: "Orbital cutting, beveling, and tube welding",
+    description:
+      "Axxair orbital cutting, beveling, and welding equipment used in aerospace, semiconductor, pharmaceutical, and food industries.",
+  },
+  {
+    name: "Max Photonics",
+    slug: "max-photonics",
+    logo: "/images/brands/max-photonics.png",
+    tagline: "Fiber-laser sources for welding and cutting",
+    description:
+      "Laser equipment brand. Products coming soon; contact us for details.",
+  },
 ];
+
+export const homepageBrands: Brand[] = brands.filter((brand) => brand.showOnHomepage !== false);
 
 /** Map product frontmatter brand strings to canonical brand slugs. */
 const brandAliases: Record<string, string> = {
@@ -138,6 +210,17 @@ const brandAliases: Record<string, string> = {
   hgstar: "hgstar",
   iking: "iking",
   exact: "exact",
+  jfy: "jfy",
+  weldmax: "weldmax",
+  dwt: "dwt",
+  norton: "norton",
+  "hr laser": "hr-laser",
+  hrlaser: "hr-laser",
+  "taiwan plasma": "taiwan-plasma",
+  taiwanplasma: "taiwan-plasma",
+  axxair: "axxair",
+  "max photonics": "max-photonics",
+  maxphotonics: "max-photonics",
 };
 
 export function getBrandBySlug(slug: string): Brand | undefined {
